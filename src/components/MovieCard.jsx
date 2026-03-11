@@ -32,7 +32,7 @@ export function MovieCard({ movie }) {
       </div>
       <div className="movie-info">
         <h3>{movie.title}</h3>
-        <p>{movie.realase_date?.split("-")[0]}</p>
+        <p>{movie.relase_date?.split("-")[0]}</p>
       </div>
     </div>
   );
