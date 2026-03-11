@@ -8,12 +8,12 @@ function Favourite() {
     return (
       <div className="favourite">
         <h2>Your Favourite</h2>
-      <div className="movies-grid">
-        {favourite.map((movie) => (
-          <MovieCard movie={movie} key={movie.id} />
-        ))}
+        <div className="movies-grid">
+          {favourite.map((movie) => (
+            <MovieCard movie={movie} key={movie.id} />
+          ))}
         </div>
-        </div>
+      </div>
     );
   }
   return (
