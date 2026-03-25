@@ -8,7 +8,7 @@ import { Movieprovider } from "./contexts/MovieContext";
 function App() {
   return (
     <Movieprovider>
-      <NavBar />
+      <NavBar />  
       <main className="main-content">
         <Routes>
           <Route path="/" element={<Home />} />
